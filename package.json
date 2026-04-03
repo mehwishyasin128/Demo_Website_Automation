@@ -1,0 +1,24 @@
+{
+  "name": "toolsqa-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for ToolsQA Selenium Training page using Page Object Model",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:header": "npx playwright test automation_scripts/tests/header.spec.js",
+    "test:hero": "npx playwright test automation_scripts/tests/hero.spec.js",
+    "test:enrollment": "npx playwright test automation_scripts/tests/enrollment-form.spec.js",
+    "test:curriculum": "npx playwright test automation_scripts/tests/curriculum.spec.js",
+    "test:footer": "npx playwright test automation_scripts/tests/footer.spec.js",
+    "report": "npx playwright show-report",
+    "report:latest": "node -e \"const fs=require('fs'),path=require('path');const reports=fs.readdirSync('playwright-report').filter(f=>f.startsWith('report-')).sort().reverse();if(reports.length>0){const dashboard=path.join('playwright-report',reports[0],'dashboard.html');console.log('Opening: '+dashboard);require('child_process').exec('start '+dashboard);}\""
+  },
+  "keywords": ["playwright", "automation", "testing", "page-object-model", "toolsqa"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
