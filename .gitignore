@@ -5,3 +5,9 @@ playwright-report/
 blob-report/
 .env
 *.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+screenshots/
